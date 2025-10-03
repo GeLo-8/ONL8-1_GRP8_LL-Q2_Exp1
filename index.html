@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICT Related Legal Bases</title>
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 1rem;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      background: linear-gradient(135deg, #e0f7fa, #f1f8ff, #e3f2fd);
+      background-attachment: fixed;
+      padding-bottom: 70px; /* space for bottom nav */
+    }
+
+    /* Header Title */
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: rgba(0, 0, 0, 0.05);
+      animation: fadeIn 1.5s ease;
+    }
+    header h1 {
+      font-size: 2rem; /* adjusted size for readability */
+      margin: 0;
+      font-weight: bold;
+      background: linear-gradient(90deg, #ff512f, #dd2476, #24c6dc, #514a9d);
+      background-size: 300%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientText 8s ease infinite;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    }
+    @keyframes gradientText {
+      0% {background-position: 0%;}
+      50% {background-position: 100%;}
+      100% {background-position: 0%;}
+    }
+
+    /* Section Style */
+    section {
+      padding: 1rem;
+      margin: 1.5rem auto;
+      max-width: 800px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+      animation: fadeIn 2s ease;
+    }
+
+    /* Accordion */
+    .accordion {
+      background: #eaf2ff;
+      color: #004aad;
+      cursor: pointer;
+      padding: 1rem;
+      width: 100%;
+      border: none;
+      text-align: left;
+      outline: none;
+      font-size: 1rem;
+      transition: 0.3s;
+      margin-top: 0.5rem;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: bold;
+    }
+    .accordion:hover {
+      background: #d0e3ff;
+      transform: scale(1.02);
+    }
+    .panel {
+      padding: 0.8rem;
+      display: none;
+      background: #f9fcff;
+      border-left: 3px solid #004aad;
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+      animation: fadeIn 0.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-8px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    ul, p {
+      margin-left: 1rem;
+    }
+
+    /* Table */
+    .table-container {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.95rem;
+      min-width: 400px;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 0.5rem;
+      text-align: left;
+    }
+    th {
+      background: #004aad;
+      color: white;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #fff;
+      padding: 1rem;
+      margin-top: 1rem;
+      background: #004aad;
+      border-radius: 0 0 12px 12px;
+    }
+
+    /* Bottom Navigation Bar */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.95);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 0.6rem 0;
+      box-shadow: 0 -2px 8px rgba(0,0,0,0.15);
+      z-index: 100;
+    }
+
+    .bottom-nav a {
+      text-decoration: none;
+      color: #333;
+      font-size: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: color 0.2s;
+    }
+
+    .bottom-nav a i {
+      font-size: 1.3rem;
+      margin-bottom: 0.2rem;
+      color: #66a6ff;
+    }
+
+    .bottom-nav a:hover {
+      color: #66a6ff;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ICT Related Legal Bases</h1>
+  </header>
+
+  <section>
+    <!-- Overview -->
+    <button class="accordion"><i class="fas fa-gavel" style="color:#c0392b;"></i> Overview of Key Concepts</button>
+    <div class="panel">
+      <ul>
+        <li><b>Anti-Bullying Law (RA 10627)</b> – Protects individuals from harassment in digital spaces.</li>
+        <li><b>Data Privacy Act (RA 10173)</b> – Safeguards personal information and grants rights over data.</li>
+        <li><b>Intellectual Property Code (RA 8293)</b> – Protects creative works and inventions.</li>
+      </ul>
+    </div>
+
+    <!-- Applications -->
+    <button class="accordion"><i class="fas fa-laptop-code" style="color:#27ae60;"></i> Practical Applications & Real-World Relevance</button>
+    <div class="panel">
+      <p>The Anti-Bullying Law encourages respectful and safe online interactions in schools and communities.</p>
+      <p>The Data Privacy Act reminds us to handle personal data responsibly and understand our digital rights.</p>
+      <p>The Intellectual Property Code teaches us to respect creativity and innovation by acknowledging original works.</p>
+    </div>
+
+    <!-- Challenges -->
+    <button class="accordion"><i class="fas fa-exclamation-triangle" style="color:#e67e22;"></i> Challenges and Solutions</button>
+    <div class="panel">
+      <div class="table-container">
+        <table>
+          <tr>
+            <th>Challenge</th>
+            <th>Solution</th>
+          </tr>
+          <tr>
+            <td>Weak Data Privacy Laws</td>
+            <td>Advocate for stronger data protection policies.</td>
+          </tr>
+          <tr>
+            <td>Cyber Threats</td>
+            <td>Invest in cybersecurity measures and training.</td>
+          </tr>
+          <tr>
+            <td>Digital Divide</td>
+            <td>Support affordable internet and digital literacy programs.</td>
+          </tr>
+          <tr>
+            <td>Misinformation</td>
+            <td>Promote media literacy and critical thinking skills.</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © Q2 Group 8
+  </footer>
+
+  <!-- Bottom Navigation Bar -->
+  <nav class="bottom-nav">
+    <a href="index.html"><i class="fas fa-home"></i>Home</a>
+    <a href="experience1.html"><i class="fas fa-gavel"></i>Exp 1</a>
+    <a href="experience2.html"><i class="fas fa-brain"></i>Exp 2</a>
+    <a href="experience3.html"><i class="fas fa-network-wired"></i>Exp 3</a>
+  </nav>
+
+  <script>
+    // Accordion functionality
+    const acc = document.getElementsByClassName("accordion");
+    for (let i = 0; i < acc.length; i++) {
+      acc[i].addEventListener("click", function() {
+        this.classList.toggle("active");
+        let panel = this.nextElementSibling;
+        panel.style.display = (panel.style.display === "block") ? "none" : "block";
+      });
+    }
+  </script>
+</body>
+</html>
